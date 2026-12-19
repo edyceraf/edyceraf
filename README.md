@@ -22,6 +22,7 @@
 ## 📌 Featured
 
 - **[Observability-tutorial](https://github.com/edyceraf/Observability-tutorial)**: a 14-chapter guide to building metrics, logs and alerting from scratch (Prometheus, Grafana, Loki, Alloy, Alertmanager)
+- **[home-server](https://github.com/edyceraf/home-server)**: staging and UAT on an old laptop with Docker Compose, Cloudflare Tunnel (no open ports) and a GitHub Actions self-hosted runner
 - **[kubernetes-Beginner](https://github.com/edyceraf/kubernetes-Beginner)**: hands-on Kubernetes training material in Bahasa Malaysia (minikube, first deployments, slides)
 
 ## 📫 Contact
